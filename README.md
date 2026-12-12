@@ -1,5 +1,9 @@
 # 💫 About Me:
-I’m a Computer Science graduate & software engineer who enjoys building scalable backend systems, clean APIs, and practical full-stack solutions.<br>I’ve worked with Python (FastAPI), Node.js, PostgreSQL, and React, focusing on writing maintainable, performance-oriented code.<br><br>I’ve built projects ranging from authentication systems (Keycloak, OAuth2) and ERP-style dashboards, to computer vision applications like drone-based face recognition and age/gender prediction using OpenCV.<br>I also enjoy working on 3D reconstruction & photogrammetry workflows (COLMAP) and optimizing pipelines for real-world data.<br><br>Beyond code, I care about system design, API security, and clean architecture, and I like turning complex problems into simple, usable solutions.<br>Currently, I’m sharpening my DSA, backend design, and interview readiness while building projects that actually solve problems.
+I'm a software engineer with a CS degree. At work I build backend and full-stack systems, mostly in Python (FastAPI), Node.js, PostgreSQL and React. Earlier projects include Keycloak and OAuth2 auth, ERP dashboards, drone-based face recognition and age/gender prediction with OpenCV, and 3D reconstruction with COLMAP.
+
+Since late November 2026 I've been learning quantitative finance by building it on Indian market data. That's 31 public repos so far, each with a live dashboard: option pricing (Black-Scholes, binomial trees, Heston, the NIFTY implied volatility surface), volatility forecasting (GARCH, LSTM), portfolio and risk tools (efficient frontier, risk parity, VaR), and trading strategies tested after real NSE costs and tax (pairs trading, momentum, PCA stat-arb, market making). Many of the strategies don't survive costs and a clean out-of-sample test, and the READMEs report that.
+
+Now I'm doing the same for machine learning: decision trees, semi-supervised learning, adversarial examples, uncertainty and a VAE, each written from scratch in NumPy and checked against scikit-learn or PyTorch.
 
 
 ## 🌐 Socials:
